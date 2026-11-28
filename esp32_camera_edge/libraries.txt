@@ -1,0 +1,3 @@
+# Thư viện phụ thuộc cho Arduino IDE / PlatformIO
+PubSubClient
+ArduinoJson
